@@ -1,4 +1,6 @@
-    The config file should look something like this:
+The config.ini file should look something like this:
+
+    
     [discord]
     webhook_url = https://discordapp.com/api/webhooks/87629431744371866618/XWx4oZctMiliGhqA6xKSXWx4oZctMiliGhqA6xKSXWx4oZctMiliGhqA6xKS-ukRePERn-kekrWb0fYMbgQBEg9Tgn
     webhook_error_url = https://discordapp.com/api/webhooks/87629431744371866618/XWx4oZctMiliGhqA6xKSXWx4oZctMiliGhqA6xKSXWx4oZctMiliGhqA6xKS-ukRePERn-kekrWb0fYMbgQBEg9Tgn
